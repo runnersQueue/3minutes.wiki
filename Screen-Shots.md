@@ -1,2 +1,3 @@
 # Screen shots of our Project
-## Shots have not been fired yet.
+## Main Page
+ Shots have not been fired yet.

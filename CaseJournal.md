@@ -2,4 +2,4 @@
 |Date| Tasks Accomplished  |Time Spent (hours) |
 |-----|--------------------|---------------------|
 |March 14, 2017 | Brainstormed Ideas. Setup GitHub project and organization. | .8 |
-|March 18, 2017 | Wiki created. | not calculated yet |
+|March 18, 2017 | Wikis created. Worked on project proposal. Drew sketch of main screen. | 3 |

@@ -1,13 +1,19 @@
 # Project overview
+
+## Game
 [Features](https://github.com/runnersQueue/3minutes/wiki/Features)
 
 [Instructions](https://github.com/runnersQueue/3minutes/wiki/Instructions)
 
 [Screenshots](https://github.com/runnersQueue/3minutes/wiki/Screen-Shots)
 
+## Development
+
 [Road Map](https://github.com/runnersQueue/3minutes/wiki/Road-Map)
 
 [Test Plan](https://github.com/runnersQueue/3minutes/wiki/Test-Plan)
+
+## Log
 
 [Case Journal](https://github.com/runnersQueue/3minutes/wiki/CaseJournal#case-journal)
 

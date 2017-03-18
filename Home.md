@@ -19,3 +19,5 @@
 
 [Michael Journal](https://github.com/runnersQueue/3minutes/wiki/Johannes-Journal)
 
+[Santana Journal](https://github.com/runnersQueue/3minutes/wiki/Santana-Journal)
+

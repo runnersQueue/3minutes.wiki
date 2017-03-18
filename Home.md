@@ -7,7 +7,7 @@
 
 [Screenshots](https://github.com/runnersQueue/3minutes/wiki/Screen-Shots)
 
-[Project Proposal] (https://github.com/runnersQueue/3minutes/wiki/Project-Proposal)
+[Project Proposal](https://github.com/runnersQueue/3minutes/wiki/Project-Proposal)
 
 ## Development
 

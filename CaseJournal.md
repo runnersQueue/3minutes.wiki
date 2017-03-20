@@ -4,3 +4,4 @@
 |March 14, 2017 | Brainstormed Ideas. Setup GitHub project and organization. | .8 |
 |March 18, 2017 | Wikis created. Worked on project proposal. Drew sketch of main screen. | 3 |
 |March 19, 2017 | Scanned and uploaded sketch to our Project Proposal. | .17 |
+|March 20, 2017 | Added our Project Proposal to the Wiki. | .17 |

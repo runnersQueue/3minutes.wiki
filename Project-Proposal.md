@@ -22,7 +22,6 @@ There will be two heats for the competition and one final.  Meaning, three diffe
 This program will run on a Windows 10 platform and will have a GUI interface
 
 ## Sketch
-![Sketch of screen](https://drive.google.com/file/d/0BxX3awqScCkseFRhRVpZeXdUVm8/view?usp=sharing)
 ![Sketch of screen](https://lh4.googleusercontent.com/kl5tAd0AR0DvidCb-Xly2WEilwEohnh3NjFdQPE-py-K39ZKH6Pg7zitJ2J5p7Upt2swGiy8odcnQao=w1366-h638-rw)
 
 ## Features

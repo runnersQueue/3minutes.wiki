@@ -2,9 +2,9 @@
 
 ## Overview
 
-You’ve just signed up for an international 5K race. You’ve competed in various 5Ks and have qualified for this competition. You prepare your best for the tournament, which is composed of various heats and a final. However, not everything is as it seems. As you approach the starting line for your first heat, you find several all-terrain ambulances parked at the starting line. A game official tells you that they will be letting the competitors go through the track one at a time. He informs you that for those who survive the course, their scores will be tallied and the top two will advance. For those that survive? Unbeknownst to you, you have just qualified and signed up for the most brutal survival competition allowed by international law. Sponsors of the game include the Experimental Science Association, the Collision and Auto-Mechanics Union, and Firefighters United. All of these sponsors have contributed to the obstacles for the event. More than running skills will be required for this race! 
+You’ve just signed up for an international 5K race. You’ve competed in various 5Ks and have qualified for this competition. You prepare your best for the tournament, which is composed of various heats and a final. However, not everything is as it seems. As you approach the starting line for your first heat, you find several all-terrain ambulances parked at the starting line. A tournament official tells you that they will be letting the competitors go through the course one at a time. He informs you that, for those who survive the course, their scores will be tallied and the top two will advance. For those that survive? Unbeknownst to you, you have just qualified and signed up for the most brutal survival competition allowed by international law. Sponsors of the game include the Experimental Science Association, the Collision and Auto-Mechanics Union, and Firefighters United. All of these sponsors have contributed to the obstacles for the event. More than running skills will be required for this race!
 
-Welcome to CC-X (Cross-Country Extreme), an adrenaline-pumping running game in which you must avoid traps and hazards before making it to the finish line. Your wits and your willpower will be put to the test as you traverse fields, forests, and unknown lands. If you can make it to the end of the level, you will receive excellent rewards and proceed to the next level. Make too many mistakes, and your life will be forfeit. Survive as long as you can, and become the master of the Cross-Country Extreme 5K!
+Welcome to CC-X (Cross-Country Extreme), an adrenaline-pumping running game in which you must avoid traps and hazards before making it to the finish line. Your wits and your willpower will be put to the test as you traverse fields, forests, and unknown lands. If you can survive the level and place in the top two of your heat, you will receive excellent rewards and proceed to the next level. Make too many mistakes, and your life will be forfeit. Survive as long as you can, and become the master of Cross-Country Extreme!
 
 
 ## Game Details
@@ -19,7 +19,7 @@ Points are awarded on a time basis. Your race will be clocked and points awarded
 There will be two heats for the competition and one final.  Meaning, three different courses and challenge themes. The levels increase with difficulty as the heats advance towards the final.
 
 ### Technical Aspects:
-This program will run on a Windows 10 platform and will have a GUI interface
+This program will run on a Windows 10 platform and will have a GUI interface using Urho. It will have a Title Screen (as previously mentioned) to allow the user to select difficulty and to load a new game. Also, the Title Screen will have buttons to an About screen (credits) and a Help screen (how to play the game).
 
 ## Sketch
 ![Sketch of screen](https://lh4.googleusercontent.com/kl5tAd0AR0DvidCb-Xly2WEilwEohnh3NjFdQPE-py-K39ZKH6Pg7zitJ2J5p7Upt2swGiy8odcnQao=w1366-h638-rw)

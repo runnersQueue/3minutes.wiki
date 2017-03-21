@@ -22,7 +22,7 @@ There will be two heats for the competition and one final.  Meaning, three diffe
 This program will run on a Windows 10 platform and will have a GUI interface using Urho. It will have a Title Screen (as previously mentioned) to allow the user to select difficulty and to load a new game. Also, the Title Screen will have buttons to an About screen (credits) and a Help screen (how to play the game).
 
 ## Sketch
-![Sketch of screen](3minutes/image.png)
+![Sketch of screen](https://github.com/runnersQueue/3minutes/blob/master/image.png?raw=true)
 
 ## Features
 ### C-Level

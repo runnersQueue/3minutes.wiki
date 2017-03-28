@@ -5,4 +5,8 @@
 |March 18, 2017 | Wikis created. Worked on project proposal. Drew sketch of main screen. | 3 |
 |March 19, 2017 | Scanned and uploaded sketch to our Project Proposal. | .17 |
 |March 20, 2017 | Added our Project Proposal to the Wiki. | .17 |
-|March 28, 2017 | 
+|March 28, 2017 | Skeleton Wikis added for the Design. Read instructions for Design and Alpha | .67 |
+|-----|--------------------|---------------------|
+
+### Time left from 45 hours
+* 40.19 hours

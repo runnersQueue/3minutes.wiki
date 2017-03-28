@@ -1,6 +1,7 @@
 # Carlos Santana's Project Journal
 
-|  Date  |      Work Done      | Time Spent |
-|--------|---------------------|------------|
-| 03.14  |    Created GitHub   |    50 mins |
-| 03.18  | Crate Proposal, Wiki|    90 mins |
+|  Date  |      Work Done        | Time Spent |
+|--------|-----------------------|------------|
+| 03.14  |    Created GitHub     |    50 mins |
+| 03.18  | Created Proposal, Wiki|    90 mins |
+| 03.27  |   Read Design Specs   |     5 mins |

@@ -1,31 +1,31 @@
 # Project overview
 
 ## Game
-[Features](https://github.com/runnersQueue/3minutes/wiki/Features)
+* [Features](https://github.com/runnersQueue/3minutes/wiki/Features)
 
-[Instructions](https://github.com/runnersQueue/3minutes/wiki/Instructions)
+* [Instructions](https://github.com/runnersQueue/3minutes/wiki/Instructions)
 
-[Screenshots](https://github.com/runnersQueue/3minutes/wiki/Screen-Shots)
+* [Screenshots](https://github.com/runnersQueue/3minutes/wiki/Screen-Shots)
 
-[Project Proposal](https://github.com/runnersQueue/3minutes/wiki/Project-Proposal)
+* [Project Proposal](https://github.com/runnersQueue/3minutes/wiki/Project-Proposal)
 
 ## Design
 
-[Design](https://github.com/runnersQueue/3minutes/wiki/Design)
+* [Design](https://github.com/runnersQueue/3minutes/wiki/Design)
 
-[Game Specification](https://github.com/runnersQueue/3minutes/wiki/Game-Specification)
+* [Game Specification](https://github.com/runnersQueue/3minutes/wiki/Game-Specification)
 
-[Road Map](https://github.com/runnersQueue/3minutes/wiki/Road-Map)
+* [Road Map](https://github.com/runnersQueue/3minutes/wiki/Road-Map)
 
 ## Development
 
-[Test Plan](https://github.com/runnersQueue/3minutes/wiki/Test-Plan)
+* [Test Plan](https://github.com/runnersQueue/3minutes/wiki/Test-Plan)
 
 ## Log
 
-[Case Journal](https://github.com/runnersQueue/3minutes/wiki/CaseJournal#case-journal)
+* [Case Journal](https://github.com/runnersQueue/3minutes/wiki/CaseJournal#case-journal)
 
-[Michael Journal](https://github.com/runnersQueue/3minutes/wiki/Johannes-Journal)
+* [Michael Journal](https://github.com/runnersQueue/3minutes/wiki/Johannes-Journal)
 
-[Santana Journal](https://github.com/runnersQueue/3minutes/wiki/Santana-Journal)
+* [Santana Journal](https://github.com/runnersQueue/3minutes/wiki/Santana-Journal)
 

@@ -9,11 +9,15 @@
 
 [Project Proposal](https://github.com/runnersQueue/3minutes/wiki/Project-Proposal)
 
+## Design
+
+[Design](https://github.com/runnersQueue/3minutes/wiki/Design)
+
 [Game Specification](https://github.com/runnersQueue/3minutes/wiki/Game-Specification)
 
-## Development
-
 [Road Map](https://github.com/runnersQueue/3minutes/wiki/Road-Map)
+
+## Development
 
 [Test Plan](https://github.com/runnersQueue/3minutes/wiki/Test-Plan)
 

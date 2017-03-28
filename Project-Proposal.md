@@ -27,16 +27,22 @@ This program will run on a Windows 10 platform and will have a GUI interface usi
 
 ## Features
 ### C-Level
-* Model/View Setup
+* High Score Screen
+* Help Screen
+* Title Screen
+* About Screen
+* Cheat Mode
 * Game Logic
 * Levels
 * Difficulty
+* Basic obstacles
 * Basic game play (no animation)
 ### B-Level
 * Game save/load
 * Animation and sound
 ### A-Level
-* Cross platform (Desktop, Mobile)
-### Bonus
 * Combat Capabilities
+### Bonus
+* Cross platform (Desktop, Mobile)
+* Advanced Obstacles
 * Back Button

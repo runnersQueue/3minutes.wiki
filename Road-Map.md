@@ -2,7 +2,7 @@
 ## Design Friday March 31
 * Road Map
 * Class Diagram
-* Game Specification - Johannes
+* Game Specification
 * High Scores - Case
 * Serialization - Santana 
 * Design

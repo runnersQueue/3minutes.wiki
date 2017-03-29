@@ -11,10 +11,7 @@
 
 
 ## Alpha Wed April 5
-* High Score Screen
-* Help Screen
-* Title Screen
-* About Screen
+* Main Menu
 * Cheat Mode
 * Game Logic
 * Level 1
@@ -31,6 +28,11 @@ Main menu
 * Select level (only level 1 functional)
 * Select difficulty (only EASY functional)
 * Character select (one hard-coded in)
+* High Score Screen
+* Help Screen
+* Title Screen
+* About Screen
+
 Update README
 * Instructions
 * Work completed

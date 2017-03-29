@@ -17,12 +17,14 @@
 ** Work completed
 ** Known issues 
 ** Link to recording 
-** Expences table
+** Expenses table
 * Journals
+* Road map
 
 
 
 ## Beta Wed April 12
+*
 
 ## Release Candidate Wed April 19
 

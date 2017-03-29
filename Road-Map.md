@@ -1,8 +1,10 @@
 # Road Map
-## Week 1
+## Design Friday March 31
 
-## Week 2
+## Alpha Wed April 5
 
-## Week 3
+## Beta Wed April 12
 
-## Week 4
+## Release Candidate Wed April 19
+
+## Final Project Mon April 24

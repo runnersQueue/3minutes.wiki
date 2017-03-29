@@ -10,6 +10,9 @@
 * All method stubs written
 
 ## Alpha Wed April 5
+|---|----|---|--|
+| Feature | Type | Developer| Status|
+
 * Cheat Mode
 * Game Logic
 * Level 1
@@ -52,4 +55,4 @@ Update README
 
 ## Final Project Mon April 24
 * Debug
-* Extra Credit? 
+* Extra Credit: Cross Platform

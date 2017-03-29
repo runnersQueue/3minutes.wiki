@@ -27,8 +27,6 @@ Main menu
 * Select difficulty (only EASY functional)
 * Character select (one hard-coded in)
 
-Fly through tracks (levels)
-
 
 
 ## Beta Wed April 12

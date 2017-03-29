@@ -10,8 +10,10 @@
 * All method stubs written
 
 ## Alpha Wed April 5
-|---|----|---|--|
 | Feature | Type | Developer| Status|
+|---|----|---|--|
+| Game Logic | Required | | |
+
 
 * Cheat Mode
 * Game Logic

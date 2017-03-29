@@ -12,19 +12,15 @@
 ## Alpha Wed April 5
 | Feature | Type | Developer| Status|
 |---|----|---|--|
-| Game Logic | Required | | |
-
-
-* Cheat Mode
-* Game Logic
-* Level 1
-* Difficulty EASY
-* Basic obstacles
-* Basic game play (no animation)
-* Alpha push
-* Screen Recording
-* Journals
-* Road map
+| Basic Game Logic | Required | | |
+| Level 1 | Required | | |
+| Difficulty EASY | Required | | |
+| Main Menu (High Score, Help, Title, About) | Required | | |
+| Alpha Push | Required | | |
+| Screen Recording | Required | | |
+| Cheat Mode | Required | | |
+| Journals | Required | All | |
+| Road Map | Required | | |
 
 Main menu 
 * Select level (only level 1 functional)

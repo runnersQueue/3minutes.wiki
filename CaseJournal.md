@@ -6,7 +6,8 @@
 |March 19, 2017 | Scanned and uploaded sketch to our Project Proposal. | .17 |
 |March 20, 2017 | Added our Project Proposal to the Wiki. | .17 |
 |March 28, 2017 | Skeleton Wikis added for the Design. Read instructions for Design and Alpha | .67 |
-|March 28, 2017 | Created a Visual Studio Project in the Repository. Looked for models to use in the game. | .67 |
+|March 29, 2017 | Created a Visual Studio Project in the Repository. Looked for models to use in the game. | .67 |
+|March 29, 2017 | Worked as team on Design and Road Map | 1.53 |
 
 ### Time left from 45 hours
 * 39.52 hours

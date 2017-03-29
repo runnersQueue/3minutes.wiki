@@ -24,6 +24,10 @@
 Main menu 
 * Select level (non-functional)
 * Select difficulty (non-functional)
+* Character select
+
+Fly through tracks
+
 
 
 ## Beta Wed April 12

@@ -17,18 +17,13 @@
 * About Screen
 * Cheat Mode
 * Game Logic
-* Levels
+* Level 1
 * Difficulty
 * Basic obstacles
 * Basic game play (no animation)
 * Alpha push
 * Screen Recording
 * Update README
-** Instructions
-** Work completed
-** Known issues 
-** Link to recording 
-** Expenses table
 * Journals
 * Road map
 
@@ -36,6 +31,12 @@ Main menu
 * Select level (only level 1 functional)
 * Select difficulty (only EASY functional)
 * Character select (one hard-coded in)
+Update README
+* Instructions
+* Work completed
+* Known issues 
+* Link to recording 
+* Expenses table
 
 
 

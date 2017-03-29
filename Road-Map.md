@@ -11,6 +11,17 @@
 
 
 ## Alpha Wed April 5
+High Score Screen
+Help Screen
+Title Screen
+About Screen
+Cheat Mode
+Game Logic
+Levels
+Difficulty
+Basic obstacles
+Basic game play (no animation)
+
 * Alpha push
 * Screen Recording
 * Update README

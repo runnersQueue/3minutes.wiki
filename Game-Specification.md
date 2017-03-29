@@ -1,1 +1,1 @@
-# Game Specification 
+# Game Specification

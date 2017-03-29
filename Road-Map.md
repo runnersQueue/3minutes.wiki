@@ -40,8 +40,11 @@ Main menu
 
 
 ## Beta Wed April 12
-*
+* Game save/load
+* Animation and sound 
 
 ## Release Candidate Wed April 19
+* Combat Capabilities
+
 
 ## Final Project Mon April 24

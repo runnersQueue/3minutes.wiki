@@ -21,6 +21,9 @@
 * Journals
 * Road map
 
+Main menu 
+* Select level (non-functional)
+* Select difficulty (non-functional)
 
 
 ## Beta Wed April 12

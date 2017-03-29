@@ -4,3 +4,4 @@
 |March 18, 2017 | Set up wiki page, create project proposal | 3 |
 |March 20, 2017 | Edit project proposal, fix image on project proposal wiki, prepare proposal for email | 1.5 |
 |March 27, 2017 | Revise project proposal wiki | 0.03 |
+|March 29, 2017 | Team collaboration on project design and road map | 1.78 |

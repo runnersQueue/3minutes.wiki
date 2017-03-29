@@ -9,18 +9,15 @@
 * Journals
 * All method stubs written
 
-
 ## Alpha Wed April 5
-* Main Menu
 * Cheat Mode
 * Game Logic
 * Level 1
-* Difficulty
+* Difficulty EASY
 * Basic obstacles
 * Basic game play (no animation)
 * Alpha push
 * Screen Recording
-* Update README
 * Journals
 * Road map
 
@@ -40,14 +37,19 @@ Update README
 * Link to recording 
 * Expenses table
 
-
-
 ## Beta Wed April 12
 * Game save/load
 * Animation and sound 
+* Level 2
+* Difficulty MEDIUM
+* Select Characters
+
 
 ## Release Candidate Wed April 19
 * Combat Capabilities
-
+* Level 3
+* Difficulty HARD
 
 ## Final Project Mon April 24
+* Debug
+* Extra Credit? 

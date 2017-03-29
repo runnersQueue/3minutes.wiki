@@ -23,11 +23,11 @@
 * Road map
 
 Main menu 
-* Select level (non-functional)
-* Select difficulty (non-functional)
-* Character select
+* Select level (only level 1 functional)
+* Select difficulty (only EASY functional)
+* Character select (one hard-coded in)
 
-Fly through tracks
+Fly through tracks (levels)
 
 
 

@@ -5,3 +5,4 @@
 | 03.14  |    Created GitHub     |    50 mins |
 | 03.18  | Created Proposal, Wiki|    90 mins |
 | 03.27  |   Read Design Specs   |     5 mins |
+| 03.29  |      Game Design      |    4:05-?  |

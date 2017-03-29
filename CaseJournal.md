@@ -10,4 +10,4 @@
 |March 29, 2017 | Worked as team on Design and Road Map | 1.53 |
 
 ### Time left from 45 hours
-* 39.52 hours
+* 37.99 hours

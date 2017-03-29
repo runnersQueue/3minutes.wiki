@@ -6,9 +6,21 @@
 * High Scores
 * Serialization
 * Design
+* Journals
 
 
 ## Alpha Wed April 5
+* Alpha push
+* Screen Recording
+* Update README
+** Instructions
+** Work completed
+** Known issues 
+** Link to recording 
+** Expences table
+* Journals
+
+
 
 ## Beta Wed April 12
 

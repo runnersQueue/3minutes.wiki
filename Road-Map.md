@@ -3,10 +3,11 @@
 * Road Map
 * Class Diagram
 * Game Specification
-* High Scores
-* Serialization
+* High Scores - Case
+* Serialization - Santana 
 * Design
 * Journals
+* All method stubs written
 
 
 ## Alpha Wed April 5

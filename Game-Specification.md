@@ -12,7 +12,7 @@ CC-X is a racing game in which you must make it to the finish line as fast as yo
 
 The game will open on a start menu. This start menu will contain the interface to start the game. You will be able to select a skin (appearance) for your character using buttons, enter your name in a text box, and choose a difficulty level from the button options. Once this information is entered, you will be able to load a new game and start playing.
 
-The start menu will also contain links (buttons) to the help tab, the about tab, and the high scores tab. The help tab will contain a detailed set of instructions on how to play. The about tab will contain the game credits. The high scores tab will [ask Johannes].
+The start menu will also contain links (buttons) to the help tab, the about tab, and the high scores tab. The help tab will contain a detailed set of instructions on how to play. The about tab will contain the game credits. The high scores tab will take you to the Hall of Fame where the top scorers (in points) will be ranked.
 
 
 ### Interface and Controls

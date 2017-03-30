@@ -6,5 +6,5 @@
 | 03.18  | Created Proposal, Wiki|    90 mins |
 | 03.27  |   Read Design Specs   |     5 mins |
 | 03.29  |   Team: Game Design   |    90 mins |
-| 03.29  | Individual: Game Specs|        TBD |
+| 03.30  | Individual: Game Specs|    3:45-?? |
 | TOTAL  |    TOTAL WORK DONE    |  3hr 55mins|

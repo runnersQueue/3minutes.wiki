@@ -8,4 +8,6 @@ CC-X is a racing game in which your character must make it to the finish line as
 
 ### Menus
 
-The game will open on a start menu.
+The game will open on a start menu. This start menu will contain links to the help tab and the about tab. The help tab will contain a detailed set of instructions on how to play. The about tab will contain the game credits.
+
+asdf 

@@ -5,3 +5,4 @@
 |March 20, 2017 | Edit project proposal, fix image on project proposal wiki, prepare proposal for email | 1.5 |
 |March 27, 2017 | Revise project proposal wiki | 0.03 |
 |March 29, 2017 | Team collaboration on project design and road map | 1.78 |
+|March 30, 2017 | Start project design (World objects and GameController) | 1 |

@@ -35,7 +35,7 @@ Upon beating the level, you will receive a congratulatory message, and the next 
 
 ### Scoring
 
-Scoring is time-based. The more time you have left at the end of a level, the more points you will receive. [A high score: ask Johannes]
+Scoring is time-based. The more time you have left at the end of a level, the more points you will receive. High scores will be displayed in a Hall of Fame that can be accessed at the main menu.
 
 
 ### Difficulty Levels

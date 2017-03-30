@@ -1,4 +1,5 @@
 # Game Specification
+by Carlos Santana
 
 ## Overview
 

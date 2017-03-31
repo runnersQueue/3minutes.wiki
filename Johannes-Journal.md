@@ -6,3 +6,4 @@
 |March 27, 2017 | Revise project proposal wiki | 0.03 |
 |March 29, 2017 | Team collaboration on project design and road map | 1.78 |
 |March 30, 2017 | Start project design (World objects and GameController) | 1 |
+|March 30, 2017 | Continue project design as a team | 1.92 |

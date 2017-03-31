@@ -8,6 +8,7 @@
 |March 28, 2017 | Skeleton Wikis added for the Design. Read instructions for Design and Alpha | .67 |
 |March 29, 2017 | Created a Visual Studio Project in the Repository. Looked for models to use in the game. | .67 |
 |March 29, 2017 | Worked as team on Design and Road Map | 1.78 |
+|March 30, 2017 | Worked on HighScores and Design with the team. | 2 |
 
 ### Time left from 45 hours
-* 37.74 hours
+* 35.74 hours

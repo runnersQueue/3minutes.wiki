@@ -19,6 +19,9 @@ The Load() method takes a string containing the filepath of the save data file. 
 
 ## Documents Containing Serialization Logic
 The interface is located at "Serializer.cs"
+
 Serialization/Deserialization can be found at "MainCharacter.cs", "Enemies.cs", and "Setting.cs"
+
 Load/Save methods can be found in "GameController.cs"
+
 Unit tests for the Load Methods can be found in "SerializationTest.cs"

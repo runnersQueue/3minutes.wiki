@@ -15,9 +15,9 @@ This a Boolean value that reports if World Object is dead (always returns false 
 This is an integer value of damage can inflict (always 101 for Setting object).
 * Health: 
 This returns the int health of the World object (Full is 100. Always 101 for Setting object.)
-* UpdatePos:
+* UpdatePos():
 This method receives a Vector3 and updates World Object Position to those coordinates
-* DetectCollision:
+* DetectCollision():
 This method returns true if another World object is within 0.05 of an object in the X and Y planes. If that other world object inflicts damage, it will automatically reduce Health accordingly.
 
 ## MainCharacter
@@ -27,11 +27,8 @@ This method returns true if another World object is within 0.05 of an object in 
 
 * The Serialize() method:
 converts each attribute of the object they represent into their string equivalent, and places these values into a single comma-delimited string. Serialize() is called by the Save() method later.
-
 * The DeSerialize() method:
-takes a single comma-delimited string for a parameter, splits the string on the commas into a string array, arranges/reformats the values of each element of the array according to their original form, and sets the values for each object's properties.
-
-DeSerialize() is called by the Load() method later.
+takes a single comma-delimited string for a parameter, splits the string on the commas into a string array, arranges/reformats the values of each element of the array according to their original form, and sets the values for each object's properties. DeSerialize() is called by the Load() method later.
 
 
 ## HighScore

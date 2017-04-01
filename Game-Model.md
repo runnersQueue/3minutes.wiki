@@ -64,4 +64,22 @@ Returns a list of all of the high scores.
 
 
 ## GameController
+
+
+### Instance Variables
+
+* Difficulty is an enumeration that presents the difficulty options of the game (Easy, Medium, Hard)
+* Level is an enumeration that determines which stage will be rendered (One, Two, Three)
+* WorldCollection is a Dictionary of IDs and WorldObjects that will contain all the WorldObjects created
+* MainChar is a GameController instance of the MainCharacter class.
+* Difficulty Selected is a property that returns the difficulty selected by the user.
+* HighestLevelReached will determine which of the levels will render. It defaults to One.
+* MainCharName is a string variable that will contain the input of the players name.
+
+
+### Methods
+
+asdf
+
+
 ## IObserver

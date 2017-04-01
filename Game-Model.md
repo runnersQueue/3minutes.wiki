@@ -7,9 +7,9 @@
 ## Enemies
 ## Serializer
 
-The serializers, in general, will convert each attribute of the object they represent into their string equivalent. It will then place these values into a single comma-delimited string.
+    * The Serialize() method will convert each attribute of the object they represent (Enemy, Character, or Setting) into their string equivalent and place these values into a single comma-delimited string, to be used by the Save() method later.
 
-The deserializers take a single comma-delimited string for a parameter and split the string on the commas into a string array. Then the values of each element of the array are arranged/reformatted according to their original form, after which these values are set for each object's properties.
+    * The DeSerialize() method takes a single comma-delimited string for a parameter and splits the string on the commas into a string array. Then it arranges/reformats the values of each element of the array according to their original form, after which these values are set for each object's properties.
 
 
 ## HighScore

@@ -22,6 +22,16 @@ This method returns true if another World object is within 0.05 of an object in 
 
 ## MainCharacter
 ## Setting
+
+* The Setting() constructor takes a SettingType and Vector3 variable as parameters. The SettingType is passed to type, and the IsDead property is set to false.
+
+* UpdatePos() takes a Vector3 position as a parameter. When implemented, it will change the position of an item in the world
+
+* DetectColllision() takes a dictionary of IDs and WorldObjects as a parameter. When implemented, it will check to see if two objects have collided and animate them accordingly.
+
+* Serialize() and DeSerialize() methods are included in this class. When implemented, Serialize() will deal with the setting and ID of the WorldObject.
+
+
 ## Enemies
 ## Serializer
 

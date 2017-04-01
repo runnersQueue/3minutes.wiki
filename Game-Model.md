@@ -80,9 +80,6 @@ Returns a list of all of the high scores.
 
 ## GameController
 
-
-### Instance Variables
-
 * Difficulty is an enumeration that presents the difficulty options of the game (Easy, Medium, Hard)
 * Level is an enumeration that determines which stage will be rendered (One, Two, Three)
 * WorldCollection is a Dictionary of IDs and WorldObjects that will contain all the WorldObjects created
@@ -90,18 +87,10 @@ Returns a list of all of the high scores.
 * Difficulty Selected is a property that returns the difficulty selected by the user.
 * HighestLevelReached will determine which of the levels will render. It defaults to One.
 * MainCharName is a string variable that will contain the input of the players name.
-
-
-### Methods
-
 * GameController() is a constructor. It takes a Difficulty parameter to determine the difficulty of the loaded game.
-
 * SetUpLevel<X>() is a trio of methods that will load level one, two, or three, depending on HighestLevelReached. Each will take a difficulty parameter to determine the difficulty logic within each level.
-
 * SetUpLevel() takes a Level and Difficulty parameter. When implemented, it will populate the world with enemies and obstacles respective to each level.
-
 * Load() takes a string parameter of a global file path. When implemented, it will read the file at this location and distribute its columns into a list. Then each element will be deserialized according to its respective version of Serialize() or DeSerialize().
-
 * Save() takes a string parameter of a global file path. When implemented it will serialize the attributes of each object and append the result to a temporary variable. Then, the contents of this variable will be written to the file at the provided location.
 
 

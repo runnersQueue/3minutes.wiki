@@ -9,6 +9,7 @@
 |March 29, 2017 | Created a Visual Studio Project in the Repository. Looked for models to use in the game. | .67 |
 |March 29, 2017 | Worked as team on Design and Road Map | 1.78 |
 |March 30, 2017 | Worked on HighScores and Design with the team. | 2 |
+|March 31, 2017 | Worked on HighScores and HighScore Unit Tests. Worked on Design documentation as a team | 2.83 |
 
 ### Time left from 45 hours
-* 35.74 hours
+* 32.91 hours

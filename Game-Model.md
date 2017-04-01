@@ -3,28 +3,33 @@
 ![Class Diagram](https://github.com/runnersQueue/3minutes/blob/master/CC-X/CC-X/CC_XClassDiagram1.png?raw=true)
 
 ## World
+* type 
+This lists the type of World Object (Setting, Enemy, or Main Character).
+* Position 
+This lists the current Vector3 position of the object.
+* ID 
+This lists the objects unique int identifier.
+* IsDead 
+This a Boolean value that reports if World Object is dead (always returns false for Setting objects).
+* Damage
+This is an integer value of damage can inflict (always 101 for Setting object).
+* Health 
+This returns the int health of the World object (Full is 100. Always 101 for Setting object.)
+* UpdatePos
+This method receives a Vector3 and updates World Object Position to those coordinates
+* DetectCollision
+This method returns true if another World object is within 0.05 of an object in the X and Y planes. If that other world object inflicts damage, it will automatically reduce Health accordingly.
+
 ## MainCharacter
 ## Setting
 ## Enemies
 ## Serializer
 
-The Serialize() method:
+* The Serialize() method:
+converts each attribute of the object they represent into their string equivalent, and places these values into a single comma-delimited string. Serialize() is called by the Save() method later.
 
-    * converts each attribute of the object they represent into their string equivalent, and
-
-    * places these values into a single comma-delimited string.
-
-Serialize() is called by the Save() method later.
-
-The DeSerialize() method:
-
-    * takes a single comma-delimited string for a parameter,
-
-    * splits the string on the commas into a string array,
-
-    * arranges/reformats the values of each element of the array according to their original form, and
-
-    * sets the values for each object's properties.
+* The DeSerialize() method:
+takes a single comma-delimited string for a parameter, splits the string on the commas into a string array, arranges/reformats the values of each element of the array according to their original form, and sets the values for each object's properties.
 
 DeSerialize() is called by the Load() method later.
 

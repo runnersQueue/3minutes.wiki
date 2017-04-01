@@ -7,3 +7,5 @@
 
 * Character 3
 ![Remy](https://github.com/runnersQueue/3minutes/blob/master/Remy.JPG?raw=true)
+
+*Characters taken from https://www.mixamo.com/

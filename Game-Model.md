@@ -106,3 +106,4 @@ Returns a list of all of the high scores.
 
 
 ## IObserver
+* Will allow the Model to interact with the View without violating Model-View Separation. 

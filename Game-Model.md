@@ -21,6 +21,21 @@ This method receives a Vector3 and updates World Object Position to those coordi
 This method returns true if another World object is within 0.05 of an object in the X and Y planes. If that other world object inflicts damage, it will automatically reduce Health accordingly.
 
 ## MainCharacter
+* PositionSinceLastCollide:
+This property stores the Vector3 position of the last collision. This is used by DetectCollision to prevent main character from dying immediately (because OnUpdate in view will report a collision several times before main character can move).
+* UpdatePos():
+This method implements UpdatePos in World.
+* DetectCollision():
+This method implements DetectCollision in World.
+* ReceiveDamage():
+This method will decrease health when main character encounters terrain obstacles (aka not enemies—that’s handled by DetectCollision).       
+* IsMainCharDead():
+This method returns IsDead (Boolean true/false).
+* Serialize():
+This method provides serialize functionality for the MainCharacter class.
+* DeSerialize():
+This method provides deserialize functionality for the MainCharacter class.
+
 ## Setting
 
 * The Setting() constructor takes a SettingType and Vector3 variable as parameters. The SettingType is passed to type, and the IsDead property is set to false.

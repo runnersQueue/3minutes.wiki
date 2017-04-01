@@ -9,5 +9,5 @@
 | 03.30  | Individual: Game Specs         |    90 mins |
 | 03.30  | Team: More Programming Work    |   120 mins |
 | 03.31  | Individual: Serialization work |    90 mins |
-| 03.31  | Team: More Programming Work    |        tba |
+| 03.31  | Team: More Programming Work    |    7:00-?? |
 | TOTAL  | TOTAL WORK DONE                | 8hr 55mins |

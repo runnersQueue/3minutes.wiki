@@ -3,21 +3,21 @@
 ![Class Diagram](https://github.com/runnersQueue/3minutes/blob/master/CC-X/CC-X/CC_XClassDiagram1.png?raw=true)
 
 ## World
-* type 
+* type: 
 This lists the type of World Object (Setting, Enemy, or Main Character).
-* Position 
+* Position: 
 This lists the current Vector3 position of the object.
-* ID 
+* ID: 
 This lists the objects unique int identifier.
-* IsDead 
+* IsDead: 
 This a Boolean value that reports if World Object is dead (always returns false for Setting objects).
-* Damage
+* Damage:
 This is an integer value of damage can inflict (always 101 for Setting object).
-* Health 
+* Health: 
 This returns the int health of the World object (Full is 100. Always 101 for Setting object.)
-* UpdatePos
+* UpdatePos:
 This method receives a Vector3 and updates World Object Position to those coordinates
-* DetectCollision
+* DetectCollision:
 This method returns true if another World object is within 0.05 of an object in the X and Y planes. If that other world object inflicts damage, it will automatically reduce Health accordingly.
 
 ## MainCharacter

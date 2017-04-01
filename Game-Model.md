@@ -33,6 +33,15 @@ This method returns true if another World object is within 0.05 of an object in 
 
 
 ## Enemies
+* Enemies(): 
+instantiates `type` and `IsDead` 
+* Serialize(): 
+contains the logic to serialize the Enemies class.
+* DeSerialize(): 
+contains the logic to deserialize the Enemies class. 
+* DetectCollision(): 
+Detects if the a type `enemies` collides with another object. Returns true is there is a collision. 
+
 ## Serializer
 
 * The Serialize():

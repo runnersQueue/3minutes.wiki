@@ -7,3 +7,4 @@
 |March 29, 2017 | Team collaboration on project design and road map | 1.78 |
 |March 30, 2017 | Start project design (World objects and GameController) | 1 |
 |March 30, 2017 | Continue project design as a team | 1.92 |
+|March 31, 2017 | Finish proj. design and work on Game Model wiki | 2.83 |

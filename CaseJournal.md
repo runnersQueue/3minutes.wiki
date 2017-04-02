@@ -10,6 +10,7 @@
 |March 29, 2017 | Worked as team on Design and Road Map | 1.78 |
 |March 30, 2017 | Worked on HighScores and Design with the team. | 2 |
 |March 31, 2017 | Worked on HighScores and HighScore Unit Tests. Created the ClassDiagram. Found graphics to use. Worked on Design documentation as a team | 2.83 |
+|April 1, 2017 | Tried converting models. Found other models to use in UrhoSharp examples | 1 |
 
 ### Time left from 45 hours
-* 32.91 hours
+* 31.91 hours

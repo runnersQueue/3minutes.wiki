@@ -23,7 +23,7 @@ You may pause the game by clicking the menu button in the top left (or by pressi
 
 Your health bar and distance meter (how much of the track you have run) are displayed in the top right.
 
-<How does the player save the game?>
+The game will save automatically at the end of each level. The player also has the option to save/load a specific file to restore a specific set of stats. These save/load buttons will appear on the main menu screen.
 
 
 ### Levels and Level Progression

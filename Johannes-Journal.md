@@ -8,3 +8,4 @@
 |March 30, 2017 | Start project design (World objects and GameController) | 1 |
 |March 30, 2017 | Continue project design as a team | 1.92 |
 |March 31, 2017 | Finish proj. design and work on Game Model wiki | 2.83 |
+|April 3, 2017 | Work on converting models | 1.5 |

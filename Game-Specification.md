@@ -23,6 +23,8 @@ You may pause the game by clicking the menu button in the top left (or by pressi
 
 Your health bar and distance meter (how much of the track you have run) are displayed in the top right.
 
+<How does the player save the game?>
+
 
 ### Levels and Level Progression
 

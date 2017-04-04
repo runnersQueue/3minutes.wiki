@@ -10,3 +10,4 @@
 |March 31, 2017 | Finish proj. design and work on Game Model wiki | 2.83 |
 |April 3, 2017 | Work on converting models | 1.5 |
 |April 3, 2017 | Set up main/title menu and developer mode | 2 |
+|April 3, 2017 | Add developer tools, add models, add input methods, work on setup scene | 1.92 |

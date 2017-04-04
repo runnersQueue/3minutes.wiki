@@ -10,5 +10,5 @@
 | 03.30  | Team: More Programming Work    | 2hr        |
 | 03.31  | Individual: Serialization work | 1hr 30mins |
 | 03.31  | Team: More Programming Work    | 2hr 50mins |
-| 04.03  | Some Worky Work                | 7:30-??    |
-| TOTAL  | TOTAL WORK DONE                |11hr 45mins |
+| 04.03  | Some Worky Work                | 2hr 15mins |
+| TOTAL  | TOTAL WORK DONE                |14hr 00mins |

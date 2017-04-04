@@ -1,12 +1,15 @@
 # Road Map
 ## Design Friday March 31
-* Road Map
-* Class Diagram
-* Game Specification
-* High Scores - Case
-* Serialization - Santana 
-* Design
-* Journals
+| Feature | Type | Developer | Status |
+|---------|------|-----------|--------|
+| Road Map|Required| Case | In Progress|
+|Class Diagram|Required|Case/Everyone|Completed on Time|
+|Game Specification|Required|Santana|Completed on Time|
+|High Scores|Required|Case|Revision in Alpha/Beta|
+|Serialization|Required|Santana|Revision in Alpha/Beta|
+|Design|Required|Everyone|Completed on Time|
+|Journals|Required|Everyone|Up to Date as of March 31|
+|Method Stubs|Required|Everyone|Completed on Time|
 * All method stubs written
 
 ## Alpha Wed April 5

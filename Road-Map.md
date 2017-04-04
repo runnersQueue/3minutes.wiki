@@ -1,16 +1,20 @@
 # Road Map
 ## Design Friday March 31
-| Feature | Type | Developer | Status |
+| GitHub Document | Type | Developer | Status |
 |---------|------|-----------|--------|
 | Road Map|Required| Case | In Progress|
-|Class Diagram|Required|Case/Everyone|Completed on Time|
+|Class Diagram|Required|Everyone|Completed on Time|
 |Game Specification|Required|Santana|Completed on Time|
-|High Scores|Required|Case|Revision in Alpha/Beta|
-|Serialization|Required|Santana|Revision in Alpha/Beta|
-|Design|Required|Everyone|Completed on Time|
+|Design|Required|Each Person|Completed on Time|
 |Journals|Required|Everyone|Up to Date as of March 31|
+
+| Project Feature | Type | Developer | Status |
+|---------|------|-----------|--------|
+|Class Diagram|Required|Case|Completed on Time|
+|High Scores|Required|Case|Revision in Alpha/Beta|
+|Serialization/Load-Save|Required|Santana|Revision in Alpha/Beta|
 |Method Stubs|Required|Everyone|Completed on Time|
-* All method stubs written
+
 
 ## Alpha Wed April 5
 | Feature | Type | Developer| Status|

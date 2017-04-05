@@ -23,7 +23,7 @@
 | Screen Recording | Required | Case | Completed |
 | Journals | Required | All | |
 | Road Map | Required | Case| |
-| Update README | Required | Case Santana | | 
+| Update README | Required | Case & Santana | | 
 
 | Project Feature | Type | Developer| Status|
 |---|----|---|--|

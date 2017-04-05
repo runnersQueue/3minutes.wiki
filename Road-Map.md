@@ -38,8 +38,8 @@
 |---|----|---|--|
 |Update Road Map | Required | | Not completed |
 |Update Journals | Required | All | Not completed |
-| Feature | Type | Developer| Status|
 
+| Feature | Type | Developer| Status|
 |---|----|---|--|
 | Game save/load | Required | Santana | |
 | Animation and sound | Required | | Not completed |

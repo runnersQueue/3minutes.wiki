@@ -14,6 +14,7 @@
 |April 3, 2017 | Worked on models. Search for `.mdl` file formats. Worked on converting models. Uploaded some possible models to the repository. Worked in class for about 35 min on finding models. | 4.58 |
 |April 4, 2017 | Search for more models.  Attempted more model conversions. | .67 |
 |April 4, 2017 | Restructured `HighScore` by adding a class `Score` with properties for the components of the player's score. Worked on unit tests.| 1.67 |
+|April 5, 2017 | Worked as a team. Learned how to use our developer mode. Completed the Road Map and worked on the README. | 3 |
 
 ### Time left from 45 hours
-* 24.09 hours
+* 21.09 hours

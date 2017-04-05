@@ -38,6 +38,7 @@
 | Difficulty MEDIUM | Required  | |
 | Select Characters | Required  | |
 | Cheat Mode | Required | | |
+| Score | Required | Case | Not complete |
 
 
 ## Release Candidate Wed April 19

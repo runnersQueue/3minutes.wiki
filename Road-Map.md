@@ -19,11 +19,11 @@
 ## Alpha Wed April 5
 |Project Management | Type | Developer | Status |
 |---|----|---|--|
-| Alpha Push | Required | Case | |
+| Alpha Push | Required | Case | Completed |
 | Screen Recording | Required | Case | Completed |
-| Journals | Required | All | |
-| Road Map | Required | Case| |
-| Update README | Required | Case & Santana | | 
+| Journals | Required | All | Completed |
+| Road Map | Required | Case| Completed |
+| Update README | Required | Case & Santana | Completed | 
 
 | Project Feature | Type | Developer| Status|
 |---|----|---|--|

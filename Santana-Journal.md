@@ -12,5 +12,5 @@
 | 03.31  | Team: More Programming Work    | 2hr 50mins |
 | 04.03  | Team: Revisions                | 2hr 15mins |
 | 04.05  | Team: Alpha Work               | 2hr 00mins |
-| 04.05  | Individual: README.md          | 4:25-??    |
-| TOTAL  | TOTAL WORK DONE                |16hr 00mins |
+| 04.05  | Individual: README.md          | 0hr 30mins |
+| TOTAL  | TOTAL WORK DONE                |16hr 30mins |

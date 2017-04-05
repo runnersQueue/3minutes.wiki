@@ -11,5 +11,6 @@
 | 03.31  | Individual: Serialization work | 1hr 30mins |
 | 03.31  | Team: More Programming Work    | 2hr 50mins |
 | 04.03  | Team: Revisions                | 2hr 15mins |
-| 04.05  | Team: Alpha Work               | 2:15-??    |
-| TOTAL  | TOTAL WORK DONE                |14hr 00mins |
+| 04.05  | Team: Alpha Work               | 2hr 00mins |
+| 04.05  | Individual: README.md          | 4:25-??    |
+| TOTAL  | TOTAL WORK DONE                |16hr 00mins |

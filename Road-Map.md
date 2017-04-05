@@ -21,8 +21,8 @@
 |---|----|---|--|
 | Alpha Push | Required | Case | Completed |
 | Screen Recording | Required | Case | Completed |
-| Journals | Required | All | Completed |
-| Road Map | Required | Case| Completed |
+| Journals | Required | All | Up to Date as of April 5 |
+| Road Map | Required | Case| Up to Date as of April 5 |
 | Update README | Required | Case & Santana | Completed | 
 
 | Project Feature | Type | Developer| Status|

@@ -12,4 +12,4 @@
 |April 3, 2017 | Set up main/title menu and developer mode | 2 |
 |April 3, 2017 | Add developer tools, add models, add input methods, work on setup scene | 1.92 |
 |April 4, 2017 | Create scene ground/placement, set/place scene lighting | 1.5 |
-|April 4, 2017 | Rename model classes, create input methods in GameController, start level creation/logic | 2.63 |
+|April 4, 2017 | Rename model classes, create input methods in GameController, start level creation/logic | 2.67 |

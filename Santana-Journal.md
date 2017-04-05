@@ -2,12 +2,12 @@
 
 |  Date  |          Work Done          | Time Spent |
 |--------|--------------------------------|------------|
-| 03.14  | Created GitHub                 |     50mins |
+| 03.14  | Created GitHub                 | 0hr 50mins |
 | 03.18  | Created Proposal, Wiki         | 1hr 30mins |
-| 03.27  | Read Design Specs              |      5mins |
+| 03.27  | Read Design Specs              | 0hr  5mins |
 | 03.29  | Team: Game Design              | 1hr 30mins |
 | 03.30  | Individual: Game Specs         | 1hr 30mins |
-| 03.30  | Team: More Programming Work    | 2hr        |
+| 03.30  | Team: More Programming Work    | 2hr 00mins |
 | 03.31  | Individual: Serialization work | 1hr 30mins |
 | 03.31  | Team: More Programming Work    | 2hr 50mins |
 | 04.03  | Team: Revisions                | 2hr 15mins |

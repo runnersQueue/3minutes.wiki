@@ -28,22 +28,7 @@
 | Cheat Mode | Required | | |
 | Journals | Required | All | |
 | Road Map | Required | | |
-
-Main menu 
-* Select level (only level 1 functional)
-* Select difficulty (only EASY functional)
-* Character select (one hard-coded in)
-* High Score Screen
-* Help Screen
-* Title Screen
-* About Screen
-
-Update README
-* Instructions
-* Work completed
-* Known issues 
-* Link to recording 
-* Expenses table
+| Update README | Required | | | 
 
 ## Beta Wed April 12
 | Feature | Type | Developer| Status|

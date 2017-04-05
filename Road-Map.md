@@ -27,10 +27,12 @@
 
 | Project Feature | Type | Developer| Status|
 |---|----|---|--|
-| Basic Game Logic | Required | Johannes | Complete |
+| Basic Game Logic | Required | Johannes | Completed |
 | Level 1 | Required | Johannes  | Not complete |
 | Difficulty EASY | Required | Johannes  | Not complete |
 | Main Menu (High Score, Help, Title, About) | Required | Johannes  | Not complete |
+| HighScore redesigned | Required | Case | Completed |
+| Serialization/De-serialization updated | Required | Santana | Completed | 
 
 
 ## Beta Wed April 12

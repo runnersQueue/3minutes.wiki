@@ -46,18 +46,24 @@ Update README
 * Expenses table
 
 ## Beta Wed April 12
-* Game save/load
-* Animation and sound 
-* Level 2
-* Difficulty MEDIUM
-* Select Characters
+| Feature | Type | Developer| Status|
+|---|----|---|--|
+| Game save/load | Required | Santana | |
+| Animation and sound | Required | |
+| Level 2 | Required  | |
+| Difficulty MEDIUM | Required  | |
+| Select Characters | Required  | |
 
 
 ## Release Candidate Wed April 19
-* Combat Capabilities
-* Level 3
-* Difficulty HARD
+| Feature | Type | Developer| Status|
+|---|----|---|--|
+| Combat Capabilities | Required | | |
+| Level 3 | Required | | |
+| Difficulty HARD | Required | | |
 
 ## Final Project Mon April 24
-* Debug
-* Extra Credit: Cross Platform
+| Feature | Type | Developer| Status|
+|---|----|---|--|
+| Debug | Required | All | Incomplete |
+| Extra Credit: Cross Platform | Optional | | |

@@ -24,6 +24,7 @@
 | Journals | Required | All | |
 | Road Map | Required | Case| |
 | Update README | Required | Case Santana | | 
+
 | Project Feature | Type | Developer| Status|
 |---|----|---|--|
 | Basic Game Logic | Required | Johannes | Complete |
@@ -38,6 +39,7 @@
 |Update Road Map | Required | | Not completed |
 |Update Journals | Required | All | Not completed |
 | Feature | Type | Developer| Status|
+
 |---|----|---|--|
 | Game save/load | Required | Santana | |
 | Animation and sound | Required | | Not completed |
@@ -53,6 +55,7 @@
 |---|----|---|--|
 |Update Road Map | Required | | Not completed |
 |Update Journals | Required | All | Not completed |
+
 | Feature | Type | Developer| Status|
 |---|----|---|--|
 | Combat Capabilities | Required | | Not completed |
@@ -64,6 +67,7 @@
 |---|----|---|--|
 |Update Road Map | Required | | Not completed |
 |Update Journals | Required | All | Not completed | 
+
 | Feature | Type | Developer| Status|
 |---|----|---|--|
 | Debug | Required | All | Incomplete |

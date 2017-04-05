@@ -5,7 +5,7 @@
 | Road Map|Required| Case | In Progress|
 |Class Diagram|Required|Everyone|Completed on Time|
 |Game Specification|Required|Santana|Completed on Time|
-|Design|Required|Each Person|Completed on Time|
+|Design|Required|Each Person Gets One Document|Completed on Time|
 |Journals|Required|Everyone|Up to Date as of March 31|
 
 | Project Feature | Type | Developer | Status |

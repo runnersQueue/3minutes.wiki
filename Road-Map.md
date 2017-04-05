@@ -19,16 +19,15 @@
 ## Alpha Wed April 5
 | Feature | Type | Developer| Status|
 |---|----|---|--|
-| Basic Game Logic | Required | | |
-| Level 1 | Required | | |
-| Difficulty EASY | Required | | |
-| Main Menu (High Score, Help, Title, About) | Required | | |
-| Alpha Push | Required | | |
-| Screen Recording | Required | | |
-| Cheat Mode | Required | | |
+| Basic Game Logic | Required | Johannes | Complete |
+| Level 1 | Required | Johannes  | Not complete |
+| Difficulty EASY | Required | Johannes  | Not complete |
+| Main Menu (High Score, Help, Title, About) | Required | Johannes  | Not complete |
+| Alpha Push | Required | Case | |
+| Screen Recording | Required | Case | |
 | Journals | Required | All | |
-| Road Map | Required | | |
-| Update README | Required | | | 
+| Road Map | Required | All | |
+| Update README | Required |  | | 
 
 ## Beta Wed April 12
 | Feature | Type | Developer| Status|
@@ -38,6 +37,7 @@
 | Level 2 | Required  | |
 | Difficulty MEDIUM | Required  | |
 | Select Characters | Required  | |
+| Cheat Mode | Required | | |
 
 
 ## Release Candidate Wed April 19

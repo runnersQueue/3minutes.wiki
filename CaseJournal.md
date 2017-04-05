@@ -13,7 +13,7 @@
 |April 1, 2017 | Tried converting models. Found other models to use in UrhoSharp examples | 1 |
 |April 3, 2017 | Worked on models. Search for `.mdl` file formats. Worked on converting models. Uploaded some possible models to the repository. Worked in class for about 35 min on finding models. | 4.58 |
 |April 4, 2017 | Search for more models.  Attempted more model conversions. | .67 |
-|April 4, 2017 | Restructured `HighScore` by adding a class `Score` with properties for the components of the player's score. | 1.5 |
+|April 4, 2017 | Restructured `HighScore` by adding a class `Score` with properties for the components of the player's score. Worked on unit tests.| 1.67 |
 
 ### Time left from 45 hours
-* 24.26 hours
+* 24.09 hours

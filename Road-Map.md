@@ -24,7 +24,7 @@
 | Difficulty EASY | Required | Johannes  | Not complete |
 | Main Menu (High Score, Help, Title, About) | Required | Johannes  | Not complete |
 | Alpha Push | Required | Case | |
-| Screen Recording | Required | Case |  |
+| Screen Recording | Required | Case | Completed |
 | Journals | Required | All | |
 | Road Map | Required | All | |
 | Update README | Required | Case Santana | | 

@@ -41,7 +41,7 @@
 
 | Feature | Type | Developer| Status|
 |---|----|---|--|
-| Game save/load | Required | Santana | |
+| Game save/load | Required | Santana | Not completed |
 | Animation and sound | Required | | Not completed |
 | Level 2 | Required | | Not completed |
 | Difficulty MEDIUM | Required | | Not completed |

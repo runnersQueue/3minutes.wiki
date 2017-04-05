@@ -17,9 +17,9 @@ The start menu will also contain links (buttons) to the help tab, the about tab,
 
 ### Interface and Controls
 
-When the game starts, you will be able to control the runner onscreen. You can change lanes by pressing the left and right arrow keys. A back button (down arrow key) will be added in the bonus version. Your character is set to always run unless they run into an obstacle, in which case they will stop until you change lanes.
+When the game starts, you will be able to control the runner onscreen. You move by pressing the arrow keys. Up arrow and down arrow move your character forward and back respectively. Left arrow and right arrow move your character left and right respectively. Your character will stand still if you are not pressing any arrow keys. 
 
-You may pause the game by clicking the menu button in the top left (or by pressing the letter 'M'). There you will have the option to resume, start over, or exit the game.
+You may pause the game by clicking the menu button in the top left. There you will have the option to resume, start over, or exit the game.
 
 Your health bar and distance meter (how much of the track you have run) are displayed in the top right.
 

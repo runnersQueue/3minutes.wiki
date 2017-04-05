@@ -1,6 +1,6 @@
 # Road Map
 ## Design Friday March 31
-| GitHub Document | Type | Developer | Status |
+| Project Management | Type | Developer | Status |
 |---------|------|-----------|--------|
 | Road Map|Required| Case | In Progress|
 |Class Diagram|Required|Everyone|Completed on Time|
@@ -10,46 +10,61 @@
 
 | Project Feature | Type | Developer | Status |
 |---------|------|-----------|--------|
-|Class Diagram|Required|Case|Completed on Time|
-|High Scores|Required|Case|Revision in Alpha/Beta|
-|Serialization/Load-Save|Required|Santana|Revision in Alpha/Beta|
-|Method Stubs|Required|Everyone|Completed on Time|
+|Class Diagram | Required | Case | Completed on Time |
+|High Scores | Required | Case|Revision in Alpha/Beta |
+|Serialization/Load-Save | Required | Santana | Revision in Alpha/Beta |
+|Method Stubs | Required | Everyone | Completed on Time |
 
 
 ## Alpha Wed April 5
-| Feature | Type | Developer| Status|
+|Project Management | Type | Developer | Status |
+|---|----|---|--|
+| Alpha Push | Required | Case | |
+| Screen Recording | Required | Case | Completed |
+| Journals | Required | All | |
+| Road Map | Required | Case| |
+| Update README | Required | Case Santana | | 
+| Project Feature | Type | Developer| Status|
 |---|----|---|--|
 | Basic Game Logic | Required | Johannes | Complete |
 | Level 1 | Required | Johannes  | Not complete |
 | Difficulty EASY | Required | Johannes  | Not complete |
 | Main Menu (High Score, Help, Title, About) | Required | Johannes  | Not complete |
-| Alpha Push | Required | Case | |
-| Screen Recording | Required | Case | Completed |
-| Journals | Required | All | |
-| Road Map | Required | All | |
-| Update README | Required | Case Santana | | 
+
 
 ## Beta Wed April 12
+|Project Management | Type | Developer | Status |
+|---|----|---|--|
+|Update Road Map | Required | | Not completed |
+|Update Journals | Required | All | Not completed |
 | Feature | Type | Developer| Status|
 |---|----|---|--|
 | Game save/load | Required | Santana | |
-| Animation and sound | Required | |
-| Level 2 | Required  | |
-| Difficulty MEDIUM | Required  | |
-| Select Characters | Required  | |
-| Cheat Mode | Required | | |
+| Animation and sound | Required | | Not completed |
+| Level 2 | Required | | Not completed |
+| Difficulty MEDIUM | Required | | Not completed |
+| Select Characters | Required | | Not completed |
+| Cheat Mode | Required | | Not completed |
 | Score | Required | Case | Not complete |
 
 
 ## Release Candidate Wed April 19
+|Project Management | Type | Developer | Status |
+|---|----|---|--|
+|Update Road Map | Required | | Not completed |
+|Update Journals | Required | All | Not completed |
 | Feature | Type | Developer| Status|
 |---|----|---|--|
-| Combat Capabilities | Required | | |
-| Level 3 | Required | | |
-| Difficulty HARD | Required | | |
+| Combat Capabilities | Required | | Not completed |
+| Level 3 | Required | | Not completed |
+| Difficulty HARD | Required | | Not completed |
 
 ## Final Project Mon April 24
+|Project Management | Type | Developer | Status |
+|---|----|---|--|
+|Update Road Map | Required | | Not completed |
+|Update Journals | Required | All | Not completed | 
 | Feature | Type | Developer| Status|
 |---|----|---|--|
 | Debug | Required | All | Incomplete |
-| Extra Credit: Cross Platform | Optional | | |
+| Extra Credit: Cross Platform | Optional | | Not completed |

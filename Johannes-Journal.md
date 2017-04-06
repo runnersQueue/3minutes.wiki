@@ -15,3 +15,4 @@
 |April 4, 2017 | Rename model classes, create input methods in GameController, start level creation/logic | 2.77 |
 |April 5, 2017 | Create Main Char on new game select, add controls/animation for Main Char movement, move camera w/ Main Char, set end game zone detection, GameController LevelSetUp calls IObserver LevelSetup| 1.18 |
 | April 5, 2017 | Update Road Map, add experience property/points property to Main Char, add CalcExperience and CalcPoints to GameController | 0.58 |
+| April 6, 2017 | Convert and add Audi model/textures, convert and add tree model/textures (add to developer mode), code CreateAudi | 4.83 |

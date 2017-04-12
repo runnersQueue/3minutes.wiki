@@ -17,3 +17,4 @@
 | April 5, 2017 | Update Road Map, add experience property/points property to Main Char, add CalcExperience and CalcPoints to GameController | 0.58 |
 | April 6, 2017 | Convert and add Audi model/textures, convert and add tree model/textures (add to developer mode), code CreateAudi | 4.83 |
 | April 11, 2017 | Restrict Main Char to game boundaries | 0.14 |
+| April 11, 2017 | Work on collision detection, update/run unit tests | 3.13 |

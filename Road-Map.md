@@ -40,6 +40,7 @@
 |---|----|---|--|
 |Update Road Map | Required | Santana | In Progress |
 |Update Journals | Required | All | In Progress |
+| Assess Comments | Required | Santana | In Progress |
 
 | Feature | Type | Developer| Status|
 |---|----|---|--|

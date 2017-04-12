@@ -49,7 +49,6 @@
 | Basic Obstacles | Required | Johannes | Not completed |
 | Level 2 | Required | ?? | Not completed |
 | Difficulty MEDIUM | Required | Johannes | Not completed |
-| Select Characters | Required | ?? | Not completed |
 | Cheat Mode | Required | ?? | Not completed |
 | Scoring | Required | Case | Not complete |
 
@@ -63,11 +62,12 @@
 | Feature | Type | Developer| Status|
 |---|----|---|--|
 | Animation and Sound | Required | | Not completed |
+| Select Characters | Required | | Not completed |
 | Combat Capabilities | Required | | Not completed |
 | Level 3 | Required | | Not completed |
 | Difficulty HARD | Required | | Not completed |
 
-## Final Project Mon April 24
+## Final Release Mon April 24
 |Project Management | Type | Developer | Status |
 |---|----|---|--|
 |Update Road Map | Required | | Not completed |

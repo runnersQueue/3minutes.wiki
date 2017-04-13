@@ -13,5 +13,6 @@
 | 04.03  | Team: Revisions                | 2hr 15mins |
 | 04.05  | Team: Alpha Work               | 2hr 00mins |
 | 04.05  | Individual: README.md          | 0hr 30mins |
-| 04.11  | Team: Beta Work                | 8:45-??    |
-| TOTAL  | TOTAL WORK DONE                |16hr 30mins |
+| 04.11  | Team: Beta Work                | 1hr 00mins |
+| 04.12  | Individual: GitHub Maintenance | 1hr 00mins |
+| TOTAL  | TOTAL WORK DONE                |18hr 30mins |

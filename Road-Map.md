@@ -38,17 +38,21 @@
 ## Beta Wed April 12
 |Project Management | Type | Developer | Status |
 |---|----|---|--|
-|Update Road Map | Required | Santana | In Progress |
-|Update Journals | Required | All | In Progress |
-| Assess Comments | Required | Santana | In Progress |
+|Update Road Map | Required | Santana | Completed |
+| Screen Recording | Required | Case | Completed |
+| Update README | Required | Santana | Up to Date as of April 12 |
+|Update Journals | Required | All | Up to Date as of April 12 |
+| Assess Comments | Required | Santana | Completed |
 
 | Feature | Type | Developer| Status|
 |---|---|---|---|
+| Load/Save Methods Revised | Required | Santana | Completed |
 | Game save/load | Required | Santana | Not completed |
+| Select characters | Required | Johannes | Completed |
 | High Score save/load | Required | Case | Not completed |
-| High Score Window | Required | Johannes | Not completed |
-| Basic Obstacles | Required | Johannes | Not completed |
-| Cheat Mode | Required | ?? | Not completed |
+| High Score Window | Required | Johannes/Case | Window exists, is empty |
+| Level 1 | Required | Case | Completed |
+| Basic Obstacles | Required | Johannes/Case | Obstacles exist, cannot collide |
 | Scoring | Required | Case | Not complete |
 
 
@@ -61,7 +65,8 @@
 | Feature | Type | Developer| Status|
 |---|----|---|--|
 | Animation and Sound | Required | | Not completed |
-| Select Characters | Required | | Not completed |
+| Game save/load | Required | Santana | |
+| Cheat Mode | Required | | Not Completed |
 | Combat Capabilities | Required | | Not completed |
 | Levels 2 & 3 | Required | | Not completed |
 | Difficulty MEDIUM & HARD | Required | | Not completed |

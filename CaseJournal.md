@@ -16,8 +16,8 @@
 |April 4, 2017 | Restructured `HighScore` by adding a class `Score` with properties for the components of the player's score. Worked on unit tests.| 1.67 |
 |April 5, 2017 | Worked as a team. Learned how to use our developer mode. Completed the Road Map and worked on the README. | 3 |
 |April 11, 2017 | Worked on Level 1 placement of objects.| 1.33 |
-|April 12, 2017 | Created CreateForestLevel1 and tested it. | 1 |
-|April 12, 2017 | Created CreateCarsLevel1 and MoveCars. | |
+|April 12, 2017 | Created `CreateForestLevel1` and tested it. | 1 |
+|April 12, 2017 | Created `CreateCarsLevel1` and `MoveCars`. Tweeked forest to work. Look at how to do `About`. Recorded video. Beta push.  | 3.5 |
 
 ### Time left from 45 hours
 * 21.09 hours

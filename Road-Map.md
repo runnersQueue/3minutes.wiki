@@ -43,13 +43,11 @@
 | Assess Comments | Required | Santana | In Progress |
 
 | Feature | Type | Developer| Status|
-|---|----|---|--|
+|---|---|---|---|
 | Game save/load | Required | Santana | Not completed |
 | High Score save/load | Required | Case | Not completed |
 | High Score Window | Required | Johannes | Not completed |
 | Basic Obstacles | Required | Johannes | Not completed |
-| Level 2 | Required | ?? | Not completed |
-| Difficulty MEDIUM | Required | Johannes | Not completed |
 | Cheat Mode | Required | ?? | Not completed |
 | Scoring | Required | Case | Not complete |
 
@@ -65,8 +63,8 @@
 | Animation and Sound | Required | | Not completed |
 | Select Characters | Required | | Not completed |
 | Combat Capabilities | Required | | Not completed |
-| Level 3 | Required | | Not completed |
-| Difficulty HARD | Required | | Not completed |
+| Levels 2 & 3 | Required | | Not completed |
+| Difficulty MEDIUM & HARD | Required | | Not completed |
 
 ## Final Release Mon April 24
 |Project Management | Type | Developer | Status |

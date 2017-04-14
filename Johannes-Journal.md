@@ -20,3 +20,4 @@
 | April 11, 2017 | Work on collision detection, update/run unit tests, add help, about, and high score windows (as well as a high score button on main menu) | 3.84 |
 | April 12, 2017 | Add timer and health monitors to screen, finish character select, animate cars | 2.75 | 
 | April 13, 2017 | Add end level window/message, redo/implement collision detection, adjust health/time notifications on screen, create/implement death logic | 2.83 |
+| April 13, 2017 | Adjust end of level window popup, try to reduce lag time for level 1 | 0.25 |

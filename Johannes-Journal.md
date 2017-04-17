@@ -23,4 +23,4 @@
 | April 13, 2017 | Adjust end of level popup window,reduce lag for level 1, remove high-poly cars (add low-poly), add multiple cars/speeds. | 1.12 |
 | April 14, 2017 | Remove end of level/time bug. Move end of level logic into GameCommands | 0.27 |
 | April 15, 2017 | Add low-poly trees, create forest, move half of cars to close lane | 0.85 |
-| April 17, 2017 | Add Qualifying time logic, start difficulty selection logic, work on end of level/advance level/restart level logic | 2.95 |
+| April 17, 2017 | Add Qualifying time logic, start difficulty selection logic, work on end of level/advance level/restart level logic | 3.02 |

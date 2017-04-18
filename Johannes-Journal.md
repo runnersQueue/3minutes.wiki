@@ -25,3 +25,4 @@
 | April 15, 2017 | Add low-poly trees, create forest, move half of cars to close lane | 0.85 |
 | April 17, 2017 | Add Qualifying time logic, start difficulty selection logic, work on end of level/advance level/restart level logic | 3.02 |
 | April 18, 2017 | Work on level 2 landscape | 0.73 |
+| April 18, 2017 | Create Experience logic, update gui view | 1.18 |

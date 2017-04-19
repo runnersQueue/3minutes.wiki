@@ -22,5 +22,6 @@
 |April 19, 2017 | I worked on `HighScore` getting the files to write and be deleted properly. | .83 |
 |April 19, 2017 | I worked on `HighScore` trying to get the scores to be properly sorted. | .83 |
 |April 19, 2017 | | | 
+|Total| | 32.33 | 
 ### Time left from 50 hours
-* 21.09 hours
+* 17.67 hours

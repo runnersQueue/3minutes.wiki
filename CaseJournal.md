@@ -17,7 +17,10 @@
 |April 5, 2017 | Worked as a team. Learned how to use our developer mode. Completed the Road Map and worked on the README. | 3 |
 |April 11, 2017 | Worked on Level 1 placement of objects.| 1.33 |
 |April 12, 2017 | Created `CreateForestLevel1` and tested it. | 1 |
-|April 12, 2017 | Created `CreateCarsLevel1` and `MoveCars`. Tweeked forest to work. Look at how to do `About`. Recorded video. Beta push.  | 3.5 |
-
-### Time left from 45 hours
+|April 12, 2017 | Created `CreateCarsLevel1` and `MoveCars`. Tweaked forest to work. Look at how to do `About`. Recorded video. Beta push.  | 3.5 |
+|April 18, 2017 | I worked debugging `HighScore`. Also worked during the lab period on `HighScore` | 1.83 |
+|April 19, 2017 | I worked on `HighScore` getting the files to write and be deleted properly. | .83 |
+|April 19, 2017 | I worked on `HighScore` trying to get the scores to be properly sorted. | .83 |
+|April 19, 2017 | | | 
+### Time left from 50 hours
 * 21.09 hours

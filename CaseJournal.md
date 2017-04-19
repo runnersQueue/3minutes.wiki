@@ -21,7 +21,7 @@
 |April 18, 2017 | I worked debugging `HighScore`. Also worked during the lab period on `HighScore` | 1.83 |
 |April 19, 2017 | I worked on `HighScore` getting the files to write and be deleted properly. | .83 |
 |April 19, 2017 | I worked on `HighScore` trying to get the scores to be properly sorted. | .83 |
-|April 19, 2017 | | | 
-|Total| | 32.33 | 
+|April 19, 2017 | I updated my Journal and got `HighScore` to sort properly using a Comparison I. | .67 | 
+|Total| | 33.00 | 
 ### Time left from 50 hours
-* 17.67 hours
+* 17.00 hours

@@ -1,6 +1,6 @@
 # Carlos Santana's Project Journal
 
-|  Date  |          Work Done          | Time Spent |
+|  Date  |            Work Done           | Time Spent |
 |--------|--------------------------------|------------|
 | 03.14  | Created GitHub                 | 0hr 50mins |
 | 03.18  | Created Proposal, Wiki         | 1hr 30mins |
@@ -15,4 +15,5 @@
 | 04.05  | Individual: README.md          | 0hr 30mins |
 | 04.11  | Team: Beta Work                | 1hr 00mins |
 | 04.12  | Individual: GitHub Maintenance | 1hr 00mins |
-| TOTAL  | TOTAL WORK DONE                |18hr 30mins |
+| 04.18  | All but two unit tests written | 4hr 00mins |
+| TOTAL  | TOTAL WORK DONE                |22hr 30mins |

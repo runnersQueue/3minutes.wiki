@@ -26,4 +26,4 @@
 | April 17, 2017 | Add Qualifying time logic, start difficulty selection logic, work on end of level/advance level/restart level logic | 3.02 |
 | April 18, 2017 | Work on level 2 landscape | 0.73 |
 | April 18, 2017 | Create Experience logic, update gui view | 1.18 |
-| April 19, 2017 | Add difficulty select, add char name enter, add char name to end of level window | 0.85 |
+| April 19, 2017 | Add difficulty select, add char name enter, add char name to end of level window, add continue progress button, continue progress window/display | 1.55 |

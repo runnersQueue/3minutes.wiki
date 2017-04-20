@@ -27,3 +27,4 @@
 | April 18, 2017 | Work on level 2 landscape | 0.73 |
 | April 18, 2017 | Create Experience logic, update gui view | 1.18 |
 | April 19, 2017 | Add difficulty select, add char name enter, add char name to end of level window, add continue progress button, continue progress window/display, adjust cheat mode, add level 2 cars | 2.32 |
+| April 20, 2017 | Remove collision bug, rename MainChar.Invinsible | 0.35 |

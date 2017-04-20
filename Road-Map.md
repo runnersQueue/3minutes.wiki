@@ -29,7 +29,7 @@
 |---|----|---|--|
 | Basic Game Logic | Required | Johannes | Completed |
 | Level 1 | Required | Johannes  | Completed |
-| Difficulty EASY | Required | Johannes  | Not completed |
+| Difficulty EASY | Required | Johannes  | Pushed to Beta |
 | Main Menu (High Score, Help, Title, About) | Required | Johannes  | Completed |
 | HighScore redesigned | Required | Case | Completed |
 | Serialization/De-serialization updated | Required | Santana | Completed | 
@@ -47,29 +47,30 @@
 | Feature | Type | Developer| Status|
 |---|---|---|---|
 | Load/Save Methods Revised | Required | Santana | Completed |
-| Game save/load | Required | Santana | Not completed |
+| Game save/load | Required | Santana | Pushed to Release |
 | Select characters | Required | Johannes | Completed |
 | High Score save/load | Required | Case | Completed |
 | High Score Window | Required | Johannes/Case | Completed |
 | Level 1 | Required | Case | Completed |
 | Basic Obstacles | Required | Johannes/Case | Completed |
-| Scoring | Required | Case | Not complete |
+| Scoring | Required | Case | Completed |
 
 
 ## Release Candidate Wed April 19
 |Project Management | Type | Developer | Status |
 |---|----|---|--|
 |Update Road Map | Required | Santana | Up to Date as of April 19 |
+|Update README | Required | Santana | Up to Date as of April 19 |
 |Update Journals | Required | All | Up to Date as of April 19 |
 
 | Feature | Type | Developer| Status|
 |---|----|---|--|
-| Animation and Sound | Required | | Not completed |
-| Game save/load | Required | Santana | |
-| Cheat Mode | Required | | Not Completed |
-| Combat Capabilities | Required | | Not completed |
-| Levels 2 & 3 | Required | | Not completed |
-| Difficulty MEDIUM & HARD | Required | | Not completed |
+| Animation and Sound | Required | Johannes/Case | Animation, not Sound |
+| Game save/load | Required | Santana | In Progress |
+| Cheat Mode | Required | Johannes | Completed |
+| Combat Capabilities | Required | Johannes | Not completed |
+| Levels 2 & 3 | Required | Johannes | Level 2, not 3 |
+| Difficulty MEDIUM & HARD | Required | Johannes | Completed |
 
 ## Final Release Mon April 24
 |Project Management | Type | Developer | Status |

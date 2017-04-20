@@ -66,7 +66,7 @@
 | Feature | Type | Developer| Status|
 |---|----|---|--|
 | Animation and Sound | Required | Johannes/Case | Animation, not Sound |
-| Game save/load | Required | Santana | In Progress |
+| Game save/load | Required | Santana | Included, Debug Necessary |
 | Cheat Mode | Required | Johannes | Completed |
 | Combat Capabilities | Required | Johannes | Not completed |
 | Levels 2 & 3 | Required | Johannes | Level 2, not 3 |

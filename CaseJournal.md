@@ -22,6 +22,7 @@
 |April 19, 2017 | I worked on `HighScore` getting the files to write and be deleted properly. | .83 |
 |April 19, 2017 | I worked on `HighScore` trying to get the scores to be properly sorted. | .83 |
 |April 19, 2017 | I updated my Journal and got `HighScore` to sort properly using a Comparison I. | .67 | 
-|Total| | 33.00 | 
+|April 19, 2017 | Populated About, Help, and HighScore Screens.  HighScore fully implemented and working. Level 3 started. Recored video for Release Candidate. Tried to implement Save/Load. | 3 |
+|Total| | 36.00 | 
 ### Time left from 50 hours
-* 17.00 hours
+* 14.00 hours

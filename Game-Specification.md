@@ -23,7 +23,7 @@ Your health bar and time elapsed are displayed in the top right.
 
 ### Levels and Level Progression
 
-There are two levels in the game: Heat One, Heat Two, and the Final. Each level is progressively harder than the one before in that the number of obstacles/hazards increase (though damage will remain constant across all three levels within one difficulty) and the time limit for each level is shorter.
+There are two levels in the game: Heat One, Heat Two, and the Final. Each level is progressively harder than the one before in that the number of obstacles/hazards increase and the time limit for each level is shorter.
 
 In order to progress to the next level, your character must cross the finish line of each level with more than 0 health and within the time limit for the level. If either of these conditions is not met, you will be forced to restart the level.
 

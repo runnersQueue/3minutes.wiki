@@ -76,6 +76,7 @@
 |---|----|---|--|
 |Update Road Map | Required | Santana | In Progress |
 |Update Journals | Required | All | In Progress |
+| Update GitHub documents | Required | Santana | In Progress |
 
 | Feature | Type | Developer| Status|
 |---|----|---|--|

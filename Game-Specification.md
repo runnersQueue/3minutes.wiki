@@ -10,7 +10,7 @@ CC-X is a racing game in which you must make it to the finish line as fast as yo
 
 ### Menus
 
-The game will open on a start menu. This start menu will contain the interface to start the game. You will be able to select a skin (appearance) for your character using buttons. Once this information is entered, you will be able to start playing.
+The game will open on a start menu. This start menu will contain the interface to start the game. You will be able to select a skin (appearance) for your character, name your character, and set the difficulty level. Once this information is entered, you will be able to start playing.
 
 The start menu will also contain links (buttons) to the help tab, the about tab, and the high scores tab. The help tab will contain a detailed set of instructions on how to play. The about tab will contain the game credits. The high scores tab will take you to the Hall of Fame where the top scorers (in points) will be ranked.
 
@@ -21,7 +21,7 @@ When the game starts, you will be able to control the runner onscreen. You move 
 
 You may pause the game by clicking the menu button in the top left. There you will have the option to resume, start over, or exit the game.
 
-Your health bar and distance meter (how much of the track you have run) are displayed in the top right.
+Your health bar and time elapsed are displayed in the top right.
 
 The game will save automatically at the end of each level. The player also has the option to save/load a specific file to restore a specific set of stats. These save/load buttons will appear on the main menu screen.
 

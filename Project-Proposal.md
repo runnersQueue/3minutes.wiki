@@ -46,3 +46,4 @@ This program will run on a Windows 10 platform and will have a GUI interface usi
 * Cross platform (Desktop, Mobile)
 * Advanced Obstacles
 * Back Button
+* Character Selection

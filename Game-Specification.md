@@ -27,8 +27,7 @@ There are two levels in the game: Heat One, Heat Two, and the Final. Each level 
 
 In order to progress to the next level, your character must cross the finish line of each level with more than 0 health and within the time limit for the level. If either of these conditions is not met, you will be forced to restart the level.
 
-Upon beating the level, you will receive a congratulatory message, and the next level will be unlocked. Upon beating the final level, you will receive a special victory message, and the game will be over.
-
+Upon beating the level, you will receive a congratulatory message, and the next level will be unlocked. 
 
 ### Scoring
 

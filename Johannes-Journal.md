@@ -28,4 +28,4 @@
 | April 18, 2017 | Create Experience logic, update gui view | 1.18 |
 | April 19, 2017 | Add difficulty select, add char name enter, add char name to end of level window, add continue progress button, continue progress window/display, adjust cheat mode, add level 2 cars | 2.32 |
 | April 20, 2017 | Remove collision bug, rename MainChar.Invinsible, remove end of level experience bug, uncomment loadGameWind.Visible = true, remove CreateAudi, delete other unnecessary code | 0.68 |
-## Total: 
+## Total: 48.9 hrs.

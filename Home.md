@@ -1,3 +1,5 @@
+![Home Screen](https://github.com/runnersQueue/3minutes/blob/master/Home%20Screen.PNG)
+
 # Project overview
 
 ## Game

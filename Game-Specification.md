@@ -19,12 +19,7 @@ The start menu will also contain links (buttons) to the help tab, the about tab,
 
 When the game starts, you will be able to control the runner onscreen. You move by pressing the arrow keys. Up arrow and down arrow move your character forward and back respectively. Left arrow and right arrow move your character left and right respectively. Your character will stand still if you are not pressing any arrow keys. 
 
-You may pause the game by clicking the menu button in the top left. There you will have the option to resume, start over, or exit the game.
-
 Your health bar and time elapsed are displayed in the top right.
-
-The game will save automatically at the end of each level. The player also has the option to save/load a specific file to restore a specific set of stats. These save/load buttons will appear on the main menu screen.
-
 
 ### Levels and Level Progression
 

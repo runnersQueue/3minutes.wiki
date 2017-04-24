@@ -18,4 +18,5 @@
 | 04.18  | All but two unit tests written | 4hr 00mins |
 | 04.19  | Updated GitHub                 | 0hr 45mins |
 | 04.24  | Updated GitHub                 | 1hr 00mins |
-| TOTAL  | TOTAL WORK DONE                |24hr 15mins |
+| 04.24  | Work Day in CpS 209            | 0hr 45mins |
+| TOTAL  | TOTAL WORK DONE                |25hr 00mins |

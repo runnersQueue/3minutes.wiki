@@ -66,9 +66,9 @@
 | Feature | Type | Developer| Status|
 |---|----|---|--|
 | Animation | B-level | Johannes/Case | Completed |
-| Game save/load | B-level | Santana | Included, Debug Necessary |
+| Game save/load | B-level | Santana | Debug Necessary |
 | Cheat Mode | C-level | Johannes | Completed |
-| Levels 2 | C-level | Johannes | Level 2 |
+| Level 2 | C-level | Johannes | Completed |
 | Difficulty MEDIUM & HARD | C-level | Johannes | Completed |
 
 ## Final Release Mon April 24
@@ -88,3 +88,4 @@
 | Combat | A-level |
 | Advanced Obstacles | Bonus |
 | Cross Platform | Bonus |
+| Level 3 | C-level |

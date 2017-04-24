@@ -74,16 +74,21 @@
 ## Final Release Mon April 24
 |Project Management | Type | Developer | Status |
 |---|----|---|--|
-|Update Road Map | Required | Santana | In Progress |
-|Update Journals | Required | All | In Progress |
-| Update GitHub documents | Required | Santana | In Progress |
+| Update Road Map | Required | Santana | In Progress |
+| Update Game Specifications | Required | Santana | In Progress |
+| Update Journals | Required | All | In Progress |
+| Update README | Required | Santana | In Progress |
+| Final Video | Required | All | Incomplete |
+| GitHub Release | Required | All | Incomplete |
+| Printed Personal Reports | Required | All | Incomplete |
 
 | Feature | Type | Developer| Status|
 |---|----|---|--|
 | Debug | Required | All | Incomplete |
+| Add Comments | Required | Santana | Incomplete |
 
 
-| Scrapped Feature | Type |
+| Scrapped Features | Type |
 |------------------|------|
 | Sound | B-level |
 | Combat | A-level |

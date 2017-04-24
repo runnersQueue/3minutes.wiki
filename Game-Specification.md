@@ -36,7 +36,7 @@ Scoring is time-based. The more time you have left at the end of a level, the mo
 
 ### Difficulty Levels
 
-You have the choice of three different difficulty levels: Easy, Medium, and Hard. Easy mode will follow the basic gameplay as described above. Medium mode will decrease the time you have to beat each of the three levels; in addition, medium level hazards do more damage than their easy counterparts. Hard mode will decrease the time even more, and hard level hazards will do even more damage than their medium counterparts.
+You have the choice of three different difficulty levels: Easy, Medium, and Hard. Easy mode will follow the basic gameplay as described above. Medium mode will decrease the time you have to beat each of the three levels; in addition, medium level hazards do more damage than their easy counterparts. Hard mode will decrease the time even more.
 
 
 ### Cheat Mode

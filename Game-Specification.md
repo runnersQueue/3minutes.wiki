@@ -20,7 +20,7 @@ The start menu also contains links (buttons) to:
 
 ### Interface and Controls
 
-When the game starts, you will be able to control the runner onscreen. You move by pressing the arrow keys. Up arrow and down arrow move your character forward and back respectively. Left arrow and right arrow move your character left and right respectively. Your character will stand still if you are not pressing any arrow keys. 
+When the game starts, you can control the runner onscreen. You move by pressing the arrow keys. Up arrow and down arrow move your character forward and back respectively. Left arrow and right arrow move your character left and right respectively. Your character stands still if you are not pressing any arrow keys. 
 
 Your health bar and time elapsed are displayed in the top right.
 

@@ -24,7 +24,7 @@
 |April 19, 2017 | I updated my Journal and got `HighScore` to sort properly using a Comparison I. | .67 | 
 |April 19, 2017 | Populated About, Help, and HighScore Screens.  HighScore fully implemented and working. Level 3 started. Recorded video for Release Candidate. Tried to implement Save/Load. | 3 |
 |April 24, 2017 | Worked during class time. Figured out how to make a release version. Worked on commenting the code. | .5 |
-|April 24, 2017 | Commented the `HighScore` class and associates.  Commented parts of `Program.cs`. Tagged the Git repository. Created the Release. | |
-|Total| | 36.00 | 
+|April 24, 2017 | Commented the `HighScore` class and associates.  Commented parts of `Program.cs`. Tagged the Git repository. Created the Release. | 2.5 |
+|Total| | 39.00 | 
 ### Time left from 50 hours
-* 14.00 hours
+* 11.00 hours

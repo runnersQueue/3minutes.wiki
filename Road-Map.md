@@ -66,20 +66,19 @@
 | Feature | Type | Developer| Status|
 |---|----|---|--|
 | Animation | B-level | Johannes/Case | Completed |
-| Game save/load | B-level | Santana | Incomplete |
 | Cheat Mode | C-level | Johannes | Completed |
-| Levels 2 and 3 | C-level | Johannes | Completed |
+| Levels 2 and 3 | C-level | Johannes/Case | Completed |
 | Difficulty MEDIUM & HARD | C-level | Johannes | Completed |
 
 ## Final Release Mon April 24
 | Project Management | Type | Developer | Status |
 |---|----|---|--|
-| Update Road Map | Required | Santana | In Progress |
+| Update Road Map | Required | Santana | Complete |
 | Update Game Specifications | Required | Santana | Complete |
 | Update Journals | Required | All | Complete |
 | Update README | Required | Santana | Complete |
-| Final Video | Required | Case | Incomplete |
-| GitHub Release | Required | All | Incomplete |
+| Final Video | Required | Santana | Complete |
+| GitHub Release | Required | Case | Complete |
 
 | Feature | Type | Developer| Status|
 |---|----|---|--|
@@ -93,3 +92,4 @@
 | Combat | A-level |
 | Advanced Obstacles | Bonus |
 | Cross Platform | Bonus |
+| Load/Save Mechanism | B-level |

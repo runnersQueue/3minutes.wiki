@@ -7,7 +7,7 @@
 * [Serialization Design](https://github.com/runnersQueue/3minutes/wiki/Serialization-Design)
 
 ## Graphics
-* [Graphics](https://github.com/runnersQueue/3minutes/wiki/Graphics)
+* [Graphics: Alpha](https://github.com/runnersQueue/3minutes/wiki/Graphics)
 
 
 

@@ -22,8 +22,6 @@ The interface is located at [Serializer.cs](https://github.com/runnersQueue/3min
 
 Serialization/Deserialization can be found at [MainCharacter.cs](https://github.com/runnersQueue/3minutes/blob/master/CC-X/CC-X/Model/MainCharacter.cs), [Enemies.cs](https://github.com/runnersQueue/3minutes/blob/master/CC-X/CC-X/Model/Enemy.cs), and [Setting.cs](https://github.com/runnersQueue/3minutes/blob/master/CC-X/CC-X/Model/Nature.cs).
 
-Load/Save methods can be found in GameController.cs:
-    *https://github.com/runnersQueue/3minutes/blob/master/CC-X/CC-X/Model/GameController.cs
+Load/Save methods can be found in [GameController.cs](https://github.com/runnersQueue/3minutes/blob/master/CC-X/CC-X/Model/GameController.cs).
 
-Unit tests for the Load Methods can be found in SerializationTest.cs:
-    *https://github.com/runnersQueue/3minutes/blob/master/CC-X/CC-X/Model/SerializationTest.cs
+Unit tests for the Serialization and Load/Save Mechanisms can be found in [SerializationTest.cs](https://github.com/runnersQueue/3minutes/blob/master/CC-X/CC-X/Model/SerializationTest.cs).

@@ -5,8 +5,6 @@
 ## Game
 * [Features](https://github.com/runnersQueue/3minutes/wiki/Features)
 
-* [Instructions](https://github.com/runnersQueue/3minutes/wiki/Instructions)
-
 * [Screenshots](https://github.com/runnersQueue/3minutes/wiki/Screen-Shots)
 
 * [Project Proposal](https://github.com/runnersQueue/3minutes/wiki/Project-Proposal)

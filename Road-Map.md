@@ -47,7 +47,7 @@
 | Feature | Type | Developer| Status|
 |---|---|---|---|
 | Load/Save Methods Revised | B-level | Santana | Completed |
-| Game save/load | B-level | Santana | Pushed to Release |
+| Game save/load | B-level | Santana | Pushed to Release Candidate |
 | Select characters | Bonus | Johannes | Completed |
 | High Score save/load | C-level | Case | Completed |
 | High Score Window | C-level | Johannes/Case | Completed |

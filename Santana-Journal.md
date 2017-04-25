@@ -19,5 +19,5 @@
 | 04.19  | Updated GitHub                 | 0hr 45mins |
 | 04.24  | Updated GitHub                 | 1hr 00mins |
 | 04.24  | Work Day in CpS 209            | 1hr 00mins |
-| 04.24  | Final Touches                  | 5:15ff     |
-| TOTAL  | TOTAL WORK DONE                |25hr 15mins |
+| 04.24  | Final Touches                  | 4hr 45mins |
+| TOTAL  | TOTAL WORK DONE                |30hr 00mins |

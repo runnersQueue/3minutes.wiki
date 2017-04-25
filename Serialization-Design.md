@@ -20,7 +20,7 @@ The Load() method takes a string containing the filepath of the save data file. 
 ## Documents Containing Serialization Logic
 The interface is located at [Serializer.cs](https://github.com/runnersQueue/3minutes/blob/master/CC-X/CC-X/Model/Serializer.cs)
 
-Serialization/Deserialization can be found at [MainCharacter.cs](https://github.com/runnersQueue/3minutes/blob/master/CC-X/CC-X/Model/MainCharacter.cs), [Enemies.cs](https://github.com/runnersQueue/3minutes/blob/master/CC-X/CC-X/Model/Enemy.cs), and [Setting.cs](https://github.com/runnersQueue/3minutes/blob/master/CC-X/CC-X/Model/Nature.cs).
+Serialization/Deserialization can be found at [MainCharacter.cs](https://github.com/runnersQueue/3minutes/blob/master/CC-X/CC-X/Model/MainCharacter.cs), [Enemy.cs](https://github.com/runnersQueue/3minutes/blob/master/CC-X/CC-X/Model/Enemy.cs), and [Nature.cs](https://github.com/runnersQueue/3minutes/blob/master/CC-X/CC-X/Model/Nature.cs).
 
 Load/Save methods can be found in [GameController.cs](https://github.com/runnersQueue/3minutes/blob/master/CC-X/CC-X/Model/GameController.cs).
 
